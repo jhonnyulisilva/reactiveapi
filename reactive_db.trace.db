@@ -1,0 +1,3 @@
+2025-12-28 10:25:47.236423-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]EXTRA_INFO TBL_POKEMON"; expected "EXPLAIN, EXECUTE"; SQL statement:
+EXTRA_INFO TBL_POKEMON [42001-232]
